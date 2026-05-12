@@ -1,0 +1,41 @@
+[
+    {
+        "query": "How does the system handle peak load?",
+        "strategy_a_raw_vector_search": [
+            "Load balancers distribute incoming traffic evenly across service instances to prevent bottlenecks and improve availability during heavy request spikes.",
+            "The platform uses horizontal autoscaling to manage peak traffic loads. When CPU utilization exceeds 70%, Kubernetes HPA provisions additional instances automatically.",
+            "The system uses Redis caching to reduce database load and improve response times for frequently requested resources."
+        ],
+        "strategy_b_ai_enhanced_search": [
+            "The platform uses horizontal autoscaling to manage peak traffic loads. When CPU utilization exceeds 70%, Kubernetes HPA provisions additional instances automatically.",
+            "Container orchestration with Kubernetes enables automated deployment, scaling, and self-healing of microservices.",
+            "Load balancers distribute incoming traffic evenly across service instances to prevent bottlenecks and improve availability during heavy request spikes."
+        ]
+    },
+    {
+        "query": "How is downtime prevented?",
+        "strategy_a_raw_vector_search": [
+            "Circuit breakers prevent cascading failures between microservices by temporarily blocking requests to failing services.",
+            "The application uses active-active replication across multiple regions to minimize downtime and improve disaster recovery capabilities.",
+            "Message queues decouple asynchronous services and improve reliability during high-throughput operations."
+        ],
+        "strategy_b_ai_enhanced_search": [
+            "The application uses active-active replication across multiple regions to minimize downtime and improve disaster recovery capabilities.",
+            "Database read replicas improve scalability by distributing read-heavy workloads across multiple database instances.",
+            "Message queues decouple asynchronous services and improve reliability during high-throughput operations."
+        ]
+    },
+    {
+        "query": "How are requests routed efficiently?",
+        "strategy_a_raw_vector_search": [
+            "An API gateway handles authentication, request routing, and rate limiting for external client requests.",
+            "Load balancers distribute incoming traffic evenly across service instances to prevent bottlenecks and improve availability during heavy request spikes.",
+            "The system uses Redis caching to reduce database load and improve response times for frequently requested resources."
+        ],
+        "strategy_b_ai_enhanced_search": [
+            "An API gateway handles authentication, request routing, and rate limiting for external client requests.",
+            "Load balancers distribute incoming traffic evenly across service instances to prevent bottlenecks and improve availability during heavy request spikes.",
+            "The platform uses horizontal autoscaling to manage peak traffic loads. When CPU utilization exceeds 70%, Kubernetes HPA provisions additional instances automatically."
+        ]
+    }
+]
